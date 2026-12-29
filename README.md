@@ -1,7 +1,6 @@
 # Ossama Souadi
 
-![1337 Coding School](https://img.shields.io/badge/1337-Coding%20School-243447?style=for-the-badge&labelColor=111827&logo=42&logoColor=white)
-![Level 11,93](https://img.shields.io/badge/Level-11%2C93-00765A?style=for-the-badge&labelColor=111827)
+![osouadi · 1337 Khouribga · 42 Network · Level 11,93](./1337.svg)
 
 I’m a full-stack developer based in Morocco. I build web apps with TypeScript and write systems software in C and C++. I completed the 42 common core at 1337 Coding School in Khouribga and am now in the advanced curriculum.
 
