@@ -2,8 +2,45 @@
      width="720" height="220" viewBox="0 0 720 220" role="img" aria-labelledby="title desc">
   <title id="title">osouadi · 1337 Khouribga · Level 11,93</title>
   <desc id="desc">42 Network. 93% of the way from level 11 to level 12.</desc>
+  <style>
+    .stars { opacity: .45; }
+    .meteor, .shine { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .stars { animation: twinkle 4s ease-in-out infinite; }
+      .stars.late { animation-duration: 5.5s; animation-delay: -2.5s; }
+      .meteor { animation: streak 7s linear infinite; }
+      .shine { animation: sweep 5s ease-in-out infinite; }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: .15; }
+      45% { opacity: 1; }
+      65% { opacity: .4; }
+    }
+    @keyframes streak {
+      0%, 10% { opacity: 0; transform: translate(0, 0); }
+      14% { opacity: 1; }
+      24%, 100% { opacity: 0; transform: translate(-190px, 76px); }
+    }
+    @keyframes sweep {
+      0% { opacity: 0; transform: translateX(0); }
+      12%, 41% { opacity: .65; }
+      54%, 100% { opacity: 0; transform: translateX(735px); }
+    }
+  </style>
   <defs>
     <clipPath id="card"><rect width="720" height="220" rx="18"/></clipPath>
+    <clipPath id="completed"><rect x="35" y="176" width="604.5" height="14"/></clipPath>
+    <path id="spark" d="M-1-4h2v3h3v2H1v3h-2V1h-3v-2h3Z"/>
+    <linearGradient id="tail">
+      <stop stop-color="#fff"/>
+      <stop offset=".25" stop-color="#95eeff" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#95eeff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glint">
+      <stop stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".56" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
     <linearGradient id="shade">
       <stop stop-color="#080e18"/>
       <stop offset=".38" stop-color="#080e18" stop-opacity=".8"/>
@@ -27,6 +64,22 @@
     <use xlink:href="#mountains"/>
     <rect width="720" height="220" fill="url(#shade)"/>
     <rect width="720" height="220" fill="url(#bottom)"/>
+    <g fill="#cefff4" shape-rendering="crispEdges">
+      <g class="stars">
+        <use xlink:href="#spark" x="390" y="64"/>
+        <use xlink:href="#spark" x="532" y="16"/>
+        <use xlink:href="#spark" x="659" y="88"/>
+      </g>
+      <g class="stars late">
+        <use xlink:href="#spark" x="322" y="24"/>
+        <use xlink:href="#spark" x="604" y="71"/>
+        <use xlink:href="#spark" x="686" y="28"/>
+      </g>
+    </g>
+    <g class="meteor">
+      <path d="M568 15 638-13" stroke="url(#tail)" stroke-width="2"/>
+      <rect x="566" y="13" width="4" height="4" fill="#fff"/>
+    </g>
     <!-- 42 mark from Simple Icons -->
     <path transform="translate(34 23) scale(2.3)" d="M19.581 16.851H24v-4.439ZM24 3.574h-4.419v4.42l-4.419 4.418v4.44h4.419v-4.44L24 7.993Zm-4.419 0h-4.419v4.42zm-6.324 8.838H4.419l8.838-8.838H8.838L0 12.412v3.595h8.838v4.419h4.419z"/>
     <path d="M109 29v44" stroke="#445469"/>
@@ -35,7 +88,10 @@
     <text x="34" y="153" font-size="36" font-weight="700">Level <tspan fill="#62f5b3">11,93</tspan></text>
     <text x="685" y="152" text-anchor="end" font-size="18" font-weight="600">93% to level 12</text>
     <rect x="35" y="176" width="650" height="14" fill="#344557"/>
-    <rect x="35" y="176" width="604.5" height="14" fill="url(#progress)"/>
+    <g clip-path="url(#completed)">
+      <rect x="35" y="176" width="650" height="14" fill="url(#progress)"/>
+      <rect class="shine" x="-90" y="176" width="125" height="14" fill="url(#glint)"/>
+    </g>
     <rect x="35" y="176" width="650" height="14" fill="url(#segments)"/>
   </g>
   <rect x=".5" y=".5" width="719" height="219" rx="18" fill="none" stroke="#293e55"/>
