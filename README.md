@@ -18,7 +18,7 @@ I’m looking for a full-stack internship or junior developer role.
 ## Selected projects
 
 - **[RedditLens](https://github.com/osouadi/RedditLens)** · Our team built a market research tool for Reddit discussions. I designed the PostgreSQL schema and built the reporting API, dashboard, and backup tools. [Watch the demo](https://osouadi.vercel.app/ft_transcendence.mp4)
-- **[WebServ](https://github.com/osouadi/WebServ)** · A non-blocking HTTP server in C++. Team project: I built the HTTP responses, GET/POST/DELETE handling, uploads, sessions, and CGI execution.
+- **[WebServ](https://github.com/osouadi/WebServ)** · A non-blocking HTTP server in C++. Team project: I built the URL parsing, HTTP responses, GET/POST/DELETE handling, uploads, sessions, and CGI execution.
 - **[Minishell](https://github.com/osouadi/Minishell)** · A Unix shell in C. Team project: I wrote the parser for pipelines, redirections, and environment variables.
 - **[cub3D](https://github.com/osouadi/Cub-3D)** · A first-person maze in C. Team project: I built the raycasting, movement and interactive doors. [Play in the browser](https://osouadi.vercel.app/#projects)
 - **[Inception](https://github.com/osouadi/Inception)** · I deployed WordPress, Nginx and MariaDB with Docker Compose, configured HTTPS and set up persistent storage.
