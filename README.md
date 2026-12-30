@@ -10,39 +10,15 @@ I’m looking for a full-stack internship or junior developer role.
 
 ## Skills
 
-**Languages**<br>
-![TypeScript](https://img.shields.io/badge/TypeScript-202B3B?logo=typescript&logoColor=60A5FA)
-![JavaScript](https://img.shields.io/badge/JavaScript-202B3B?logo=javascript&logoColor=F7DF1E)
-![C](https://img.shields.io/badge/C-202B3B?logo=c&logoColor=A8B9CC)
-![C++](https://img.shields.io/badge/C%2B%2B-202B3B?logo=cplusplus&logoColor=79B8FF)
-![Bash](https://img.shields.io/badge/Bash-202B3B?logo=gnubash&logoColor=83E3AF)
-
-**Frontend**<br>
-![React](https://img.shields.io/badge/React-202B3B?logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-202B3B?logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-202B3B?logo=tailwindcss&logoColor=38BDF8)
-![HTML](https://img.shields.io/badge/HTML-202B3B?logo=html5&logoColor=FF805C)
-![CSS](https://img.shields.io/badge/CSS-202B3B?logo=css&logoColor=C4A7FF)
-
-**Backend & databases**<br>
-![Node.js](https://img.shields.io/badge/Node.js-202B3B?logo=nodedotjs&logoColor=89D467)
-![NestJS](https://img.shields.io/badge/NestJS-202B3B?logo=nestjs&logoColor=FF6489)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-202B3B?logo=postgresql&logoColor=92C8F6)
-![Prisma](https://img.shields.io/badge/Prisma-202B3B?logo=prisma&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-202B3B?logo=redis&logoColor=FF7369)
-
-**Infrastructure & monitoring**<br>
-![Docker](https://img.shields.io/badge/Docker-202B3B?logo=docker&logoColor=60BFFF)
-![Linux](https://img.shields.io/badge/Linux-202B3B?logo=linux&logoColor=FCC624)
-![Nginx](https://img.shields.io/badge/Nginx-202B3B?logo=nginx&logoColor=65D896)
-![Git](https://img.shields.io/badge/Git-202B3B?logo=git&logoColor=FF805C)
-![Prometheus](https://img.shields.io/badge/Prometheus-202B3B?logo=prometheus&logoColor=FF805C)
-![Grafana](https://img.shields.io/badge/Grafana-202B3B?logo=grafana&logoColor=FFAD54)
+- **Languages:** TypeScript, JavaScript, C, C++, Bash
+- **Frontend:** React, Next.js, Tailwind CSS, HTML, CSS
+- **Backend and databases:** Node.js, NestJS, PostgreSQL, Prisma, Redis
+- **Infrastructure:** Docker, Linux, Nginx, Git, Prometheus, Grafana
 
 ## Selected projects
 
 - **[RedditLens](https://github.com/osouadi/RedditLens)** · Our team built a market research tool for Reddit discussions. I designed the PostgreSQL schema and built the reporting API, dashboard, and backup tools. [Watch the demo](https://osouadi.vercel.app/ft_transcendence.mp4)
-- **[WebServ](https://github.com/osouadi/WebServ)** · A non-blocking HTTP server in C++. I implemented URL parsing, request handling, and CGI execution.
-- **[Minishell](https://github.com/osouadi/Minishell)** · A Unix shell in C. I wrote the parser for pipelines, redirections, and environment variables.
-- **[cub3D](https://github.com/osouadi/Cub-3D)** · I used raycasting in C to turn a 2D maze into a first-person view with interactive doors. [Play in the browser](https://osouadi.vercel.app/#projects)
+- **[WebServ](https://github.com/osouadi/WebServ)** · A non-blocking HTTP server in C++. Team project: I built the HTTP responses, GET/POST/DELETE handling, uploads, sessions, and CGI execution.
+- **[Minishell](https://github.com/osouadi/Minishell)** · A Unix shell in C. Team project: I wrote the parser for pipelines, redirections, and environment variables.
+- **[cub3D](https://github.com/osouadi/Cub-3D)** · A first-person maze in C. Team project: I built the raycasting, movement and interactive doors. [Play in the browser](https://osouadi.vercel.app/#projects)
 - **[Inception](https://github.com/osouadi/Inception)** · I deployed WordPress, Nginx and MariaDB with Docker Compose, configured HTTPS and set up persistent storage.
