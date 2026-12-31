@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img" aria-labelledby="title"
+     font-family="monospace" font-size="15" fill="#f5f8ff">
+  <title id="title">WebServ running a CGI script, then storing, reading and deleting a file</title>
+  <rect width="720" height="300" rx="10" fill="#090e17"/>
+  <path d="M0 36h720" stroke="#253040"/>
+  <text x="34" y="24" font-size="14" fill="#b2bfd0">WebServ</text>
+  <text x="34" y="66"><tspan fill="#62f5b3">$</tspan> curl &quot;localhost:5500/hello.py?name=GitHub&quot;</text>
+  <text x="34" y="87" fill="#b2bfd0">&lt;h1&gt;Hello, GitHub&lt;/h1&gt;</text>
+  <text x="34" y="114"><tspan fill="#62f5b3">$</tspan> curl -si -d &quot;hello&quot; localhost:5500/files/note.txt | head -1</text>
+  <text x="34" y="135" fill="#b2bfd0">HTTP/1.0 201 Created</text>
+  <text x="34" y="162"><tspan fill="#62f5b3">$</tspan> curl localhost:5500/files/note.txt</text>
+  <text x="34" y="183" fill="#b2bfd0">hello</text>
+  <text x="34" y="210"><tspan fill="#62f5b3">$</tspan> curl -si -X DELETE localhost:5500/files/note.txt | head -1</text>
+  <text x="34" y="231" fill="#b2bfd0">HTTP/1.0 204 No Content</text>
+  <text x="34" y="258"><tspan fill="#62f5b3">$</tspan> curl -si localhost:5500/files/note.txt | head -1</text>
+  <text x="34" y="279" fill="#b2bfd0">HTTP/1.0 404 Not Found</text>
+</svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
      width="720" height="220" viewBox="0 0 720 220" role="img" aria-labelledby="title desc">
-  <title id="title">osouadi · 1337 Khouribga · Level 11,93</title>
+  <title id="title">Ossama Souadi · Full-Stack Developer · 1337 Khouribga · Level 11.93</title>
   <desc id="desc">42 Network. 93% of the way from level 11 to level 12.</desc>
   <style>
     .stars { opacity: .45; }
@@ -71,7 +71,7 @@
         <use xlink:href="#spark" x="659" y="88"/>
       </g>
       <g class="stars late">
-        <use xlink:href="#spark" x="322" y="24"/>
+        <use xlink:href="#spark" x="352" y="24"/>
         <use xlink:href="#spark" x="604" y="71"/>
         <use xlink:href="#spark" x="686" y="28"/>
       </g>
@@ -81,12 +81,12 @@
       <rect x="566" y="13" width="4" height="4" fill="#fff"/>
     </g>
     <!-- 42 mark from Simple Icons -->
-    <path transform="translate(34 23) scale(2.3)" d="M19.581 16.851H24v-4.439ZM24 3.574h-4.419v4.42l-4.419 4.418v4.44h4.419v-4.44L24 7.993Zm-4.419 0h-4.419v4.42zm-6.324 8.838H4.419l8.838-8.838H8.838L0 12.412v3.595h8.838v4.419h4.419z"/>
-    <path d="M109 29v44" stroke="#445469"/>
-    <text x="128" y="47" font-size="23" font-weight="700">1337 Khouribga</text>
-    <text x="128" y="71" font-family="monospace" font-size="17" fill="#9beacb">@osouadi</text>
-    <text x="34" y="153" font-size="36" font-weight="700">Level <tspan fill="#62f5b3">11,93</tspan></text>
-    <text x="685" y="152" text-anchor="end" font-size="18" font-weight="600">93% to level 12</text>
+    <path transform="translate(34 92) scale(1.25)" d="M19.581 16.851H24v-4.439ZM24 3.574h-4.419v4.42l-4.419 4.418v4.44h4.419v-4.44L24 7.993Zm-4.419 0h-4.419v4.42zm-6.324 8.838H4.419l8.838-8.838H8.838L0 12.412v3.595h8.838v4.419h4.419z"/>
+    <text x="34" y="54" font-size="36" font-weight="700" letter-spacing="-.8">Ossama Souadi<tspan fill="#62f5b3">.</tspan></text>
+    <text x="34" y="82" font-family="monospace" font-size="19" fill="#62f5b3">Full-Stack Developer</text>
+    <text x="75" y="113" font-size="16" fill="#b2bfd0">1337 Khouribga · 42 Network</text>
+    <text x="34" y="162" font-size="25" font-weight="700">Level <tspan fill="#62f5b3">11.93</tspan></text>
+    <text x="685" y="161" text-anchor="end" font-size="17" font-weight="600">93% to level 12</text>
     <rect x="35" y="176" width="650" height="14" fill="#344557"/>
     <g clip-path="url(#completed)">
       <rect x="35" y="176" width="650" height="14" fill="url(#progress)"/>
